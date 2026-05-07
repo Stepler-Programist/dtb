@@ -1,0 +1,7 @@
+{
+	"tables": [
+		1: "Architecture",
+		2: "Version",
+		3: "*Program"
+	]
+}
